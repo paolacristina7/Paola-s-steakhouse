@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante Paola-s-steakhouse</title>
+<link rel="stylesheet" href="./src/styles/global.css">
+<link rel="stylesheet" href="./src/styles/style.css">
+</head>
+<body>
+    
+    <!-- Cabeçalho superior branco -->
+    <header class="header">
+        <div class="container header-conteudo">
+            <a href="#" class="logo">
+                <span>Paola's steakhouse</span>
+            </a>
+
+            <p class="entrega-info">
+                Entregar em: <strong>Delivery, Drive Thru e Retirada</strong>
+            </p>
+
+            <div class="header-acoes">
+                <button class="btn-pesquisa">🔍 Pesquisar o que deseja</button>
+                <a href="#" class="btn-login">Login</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Seção Hero (Banner principal + Caixa de pedido) -->
+        <section class="hero">
+            <div class="container hero-conteudo">
+                <h1>Qual vai ser o seu pedido hoje?</h1>
+
+                <div class="caixa-pedido">
+                    <div class="abas-pedido">
+                        <button class="aba ativa">🛵 Delivery</button>
+                        <button class="aba">🛍️ Retirar</button>
+                    </div>
+
+                    <form class="form-endereco">
+                        <input type="text" placeholder="📍 Digite seu endereço...">
+                        <button type="submit" class="btn-buscar">🔍 Pesquisar</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Ofertas / Destaques -->
+        <section class="ofertas container">
+            <div class="grid-ofertas">
+                <!-- Card 1 -->
+                <article class="card-oferta">
+                    <div class="card-img">
+                        <img src="./src/assets/images/filemignon.svg" alt="Filé Mignon">
+                        <span class="badge-desconto">15%</span>
+                    </div>
+                    <h3>Filé Mignon</h3>
+                    <span class="tag-dias">6 Dias para encerrar</span>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="card-oferta">
+                    <div class="card-img">
+                        <img src="./src/assets/images/picanha.svg" alt="Picanha">
+                        <span class="badge-desconto">10%</span>
+                    </div>
+                    <h3>Picanha</h3>
+                    <span class="tag-dias">6 Dias para encerrar</span>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="card-oferta">
+                    <div class="card-img">
+                        <img src="./src/assets/images/presuntojamon.svg" alt="Presunto Jamón Ibérico de Bellota">
+                        <span class="badge-desconto">25%</span>
+                    </div>
+                    <h3>Presunto Jamón Ibérico de Bellota</h3>
+                    <span class="tag-dias">7 Dias para encerrar</span>
+                </article>
+
+                <!-- Card 4 -->
+                <article class="card-oferta">
+                    <div class="card-img">
+                        <img src="./src/assets/images/carnejaponesa.svg" alt="Carne Japonesa Wagyu">
+                        <span class="badge-desconto">20%</span>
+                    </div>
+                    <h3>Carne Japonesa Wagyu</h3>
+                    <span class="tag-dias">8 Dias para encerrar</span>
+                </article>
+            </div>
+        </section>
+
+      
+             <!-- Seção Como Funciona -->
+        <section class="como-funciona">
+            <div class="container">
+                <h2>Como funciona retirada no Local</h2>
+
+                <div class="passos-grid">
+                    <!-- 1. Selecione o local -->
+                    <div class="passo-item">
+                        <div class="icone-svg">
+                            <svg width="56" height="56" viewBox="0 0 24 24">
+                                <circle cx="12" cy="9" r="7" fill="#F59E0B"/>
+                                <path d="M6 12L12 22L18 12Z" fill="#F59E0B"/>
+                                <circle cx="12" cy="9" r="2.8" fill="#FFFFFF"/>
+                            </svg>
+                        </div>
+                        <h3>Selecione o local</h3>
+                        <p>Escolha a unidade onde seu pedido será retirado.</p>
+                    </div>
+
+                    <!-- 2. Escolha o pedido -->
+                    <div class="passo-item">
+                        <div class="icone-svg">
+                            <svg width="56" height="56" viewBox="0 0 24 24">
+                                <rect x="3" y="3" width="18" height="18" rx="4" fill="#F59E0B"/>
+                                <circle cx="12" cy="7.5" r="1.2" fill="#FFFFFF"/>
+                                <path d="M7 13.5a5 5 0 0 1 10 0H7z" fill="#FFFFFF"/>
+                                <rect x="6" y="15" width="12" height="1.8" rx="0.9" fill="#FFFFFF"/>
+                            </svg>
+                        </div>
+                        <h3>Escolha o pedido</h3>
+                        <p>Navegue pelo cardápio e escolha seus pratos prediletos.</p>
+                    </div>
+
+                    <!-- 3. Pague Antecipado -->
+                    <div class="passo-item">
+                        <div class="icone-svg">
+                            <svg width="56" height="56" viewBox="0 0 24 24">
+                                <rect x="5" y="2" width="14" height="20" rx="2" fill="#F59E0B"/>
+                                <text x="12" y="11" text-anchor="middle" fill="#FFFFFF" font-size="8" font-weight="bold">$</text>
+                                <rect x="8" y="14" width="8" height="1.5" rx="0.7" fill="#FFFFFF"/>
+                                <rect x="8" y="17" width="8" height="1.5" rx="0.7" fill="#FFFFFF"/>
+                            </svg>
+                        </div>
+                        <h3>Pague Antecipado</h3>
+                        <p>Pagamento rápido, seguro e prático direto pelo app.</p>
+                    </div>
+
+                    <!-- 4. Retire no local -->
+                    <div class="passo-item">
+                        <div class="icone-svg">
+                            <svg width="56" height="56" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="9" fill="#F59E0B"/>
+                                <circle cx="12" cy="12" r="5" fill="#FFFFFF"/>
+                                <circle cx="12" cy="12" r="3.2" fill="#F59E0B"/>
+                                <rect x="5" y="8" width="1.2" height="8" rx="0.6" fill="#FFFFFF"/>
+                                <rect x="17.8" y="8" width="1.2" height="8" rx="0.6" fill="#FFFFFF"/>
+                            </svg>
+                        </div>
+                        <h3>Retire no local</h3>
+                        <p>Retire seu pedido pronto no balcão e aproveite!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Detalhes de Retirada -->
+        <section class="detalhes-retirada">
+            <div class="container">
+                <h2>Detalhes de Retirada:</h2>
+
+                <div class="retirada-grid">
+                    <!-- Caixa Esquerda: Unidade Selecionada -->
+                    <div class="card-retirada">
+                        <h3>Unidade Selecionada:</h3>
+                        <input type="text" id="input-unidade" placeholder="Nenhuma unidade selecionada..." readonly>
+
+                        <div class="status-pronto">
+                            <span>🕒 Pronto em *</span>
+                        </div>
+
+                        <button type="button" class="btn-alterar-unidade" id="btn-alterar-unidade">Alterar Unidade</button>
+                    </div>
+
+                    <!-- Caixa Direita: Botões de Ação -->
+                    <div class="card-retirada card-botoes-retirada">
+                        <button type="button" class="btn-retirar-agora" id="btn-retirar-agora">Retirar Agora (*)</button>
+                        <button type="button" class="btn-agendar" id="btn-agendar">Agendar Horário</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+<!-- Janela Modal Reutilizável -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal-caixa">
+            <button type="button" class="modal-fechar" id="modal-fechar">&times;</button>
+            <h3 id="modal-titulo">Título</h3>
+            <p id="modal-descricao">Descrição aqui</p>
+            <div id="modal-conteudo"></div>
+        </div>
+    </div>
+
+    <!-- Aviso Flutuante (Toast) -->
+    <div class="toast-aviso" id="toast-aviso"></div>
+
+    <script src="./src/scripts/scripts.js"></script>
+</body>
+        </html>

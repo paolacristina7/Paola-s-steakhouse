@@ -1,0 +1,508 @@
+/* === CABEÇALHO === */
+.header {
+    background-color: var(--cor-branco);
+    color: var(--cor-preto);
+    padding: 15px 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.header-conteudo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: bold;
+    color: var(--cor-vermelho-escuro);
+    font-size: 1.1rem;
+}
+
+.logo img {
+    width: 32px;
+}
+
+.entrega-info {
+    font-size: 0.9rem;
+    color: #4B5563;
+}
+
+.header-acoes {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.btn-pesquisa {
+    background: transparent;
+    border: none;
+    color: #4B5563;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.btn-login {
+    background-color: var(--cor-branco);
+    color: var(--cor-aviso-laranja);
+    border: 1px solid var(--cor-aviso-laranja);
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/* === SEÇÃO HERO (BANNER PRINCIPAL) === */
+.hero {
+    background-color: var(--cor-vermelho-escuro);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url('../assets/images/bannerprincipal.svg');
+    background-size: cover;
+    background-position: center;
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    padding: 40px 0;
+
+}
+
+.hero-conteudo {
+    width: 100%;
+}
+
+.hero h1 {
+    color: var(--cor-branco);
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+}
+
+/* Caixa branca de endereço */
+.caixa-pedido {
+    background-color: var(--cor-branco);
+    border-radius: 12px;
+    padding: 20px;
+    max-width: 550px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.abas-pedido {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #E5E7EB;
+    padding-bottom: 12px;
+}
+
+.aba {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: #F3F4F6;
+    color: #4B5563;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.aba.ativa {
+    background-color: #FEF3C7;
+    color: var(--cor-aviso-laranja);
+}
+
+.form-endereco {
+    display: flex;
+    gap: 10px;
+}
+
+.form-endereco input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #D1D5DB;
+    border-radius: 8px;
+    font-size: 0.95rem;
+}
+
+.btn-buscar {
+    background-color: var(--cor-aviso-laranja);
+    color: var(--cor-branco);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* === SEÇÃO DE OFERTAS === */
+.ofertas {
+    padding: 50px 20px;
+}
+
+.grid-ofertas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card-oferta {
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.card-oferta:hover {
+    transform: translateY(-5px);
+}
+
+.card-img {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 12px;
+    background-color: #E5E7EB;
+}
+
+.card-img img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.badge-desconto {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background-color: var(--cor-aviso-laranja);
+    color: var(--cor-branco);
+    font-weight: bold;
+    font-size: 1.3rem;
+    padding: 8px 14px;
+    border-top-right-radius: 12px;
+}
+
+.card-oferta h3 {
+    color: var(--cor-preto);
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
+.tag-dias {
+    display: inline-block;
+    background-color: #FEF3C7;
+    color: var(--cor-aviso-laranja);
+    font-weight: bold;
+    font-size: 0.8rem;
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+
+/* === SEÇÃO COMO FUNCIONA === */
+.como-funciona {
+    background: linear-gradient(180deg, #FFFBEB 0%, #FFFFFF 100%);
+    padding: 50px 0;
+    text-align: center;
+}
+
+.como-funciona h2 {
+    color: var(--cor-aviso-laranja);
+    font-size: 1.6rem;
+    margin-bottom: 40px;
+}
+
+.passos-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.icone-passo {
+    width: 60px;
+    height: 60px;
+    background-color: var(--cor-aviso-laranja);
+    color: var(--cor-branco);
+    font-size: 1.6rem;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    box-shadow: 0 6px 15px rgba(245, 158, 11, 0.3);
+}
+
+.passo-item h3 {
+    color: var(--cor-preto);
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
+.passo-item p {
+    color: #6B7280;
+    font-size: 0.85rem;
+    line-height: 1.4;
+}
+.icone-svg {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 12px;
+    filter: drop-shadow(0 8px 12px rgba(245, 158, 11, 0.35));
+}
+
+/* === SEÇÃO DETALHES DE RETIRADA === */
+.detalhes-retirada {
+    background-color: #EDE8DF;
+    padding: 40px 0 60px;
+}
+
+.detalhes-retirada h2 {
+    text-align: center;
+    color: var(--cor-preto);
+    font-size: 1.4rem;
+    margin-bottom: 30px;
+}
+
+.retirada-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+.card-retirada {
+    border: 1px solid #C8C2B8;
+    border-radius: 16px;
+    padding: 25px 30px;
+    background-color: rgba(255, 255, 255, 0.35);
+}
+
+.card-retirada h3 {
+    font-size: 1.15rem;
+    color: var(--cor-preto);
+    margin-bottom: 12px;
+}
+
+.card-retirada input {
+    width: 100%;
+    max-width: 280px;
+    padding: 8px 14px;
+    border: 1px solid var(--cor-aviso-laranja);
+    border-radius: 12px;
+    background-color: transparent;
+    color: var(--cor-preto);
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+}
+
+.status-pronto {
+    color: var(--cor-aviso-laranja);
+    font-weight: bold;
+    font-size: 0.95rem;
+    margin-bottom: 15px;
+}
+
+.btn-alterar-unidade {
+    background: transparent;
+    border: none;
+    color: var(--cor-aviso-laranja);
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    padding: 0;
+}
+
+.card-botoes-retirada {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.btn-retirar-agora {
+    width: 100%;
+    max-width: 260px;
+    background-color: var(--cor-aviso-laranja);
+    color: var(--cor-branco);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(245, 158, 11, 0.3);
+}
+
+.btn-agendar {
+    width: 100%;
+    max-width: 260px;
+    background-color: transparent;
+    color: var(--cor-preto);
+    border: 1px solid #C8C2B8;
+    padding: 12px 20px;
+    border-radius: 12px;
+    font-weight: 500;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+/* === RESPONSIVIDADE (CELULAR E TABLET) === */
+@media (max-width: 768px) {
+    .header-conteudo {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .entrega-info {
+        font-size: 0.8rem;
+    }
+
+    .hero {
+        min-height: 380px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 1.6rem;
+    }
+
+    .form-endereco {
+        flex-direction: column;
+    }
+
+    .btn-buscar {
+        width: 100%;
+    }
+
+    .grid-ofertas,
+    .passos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .grid-ofertas,
+    .passos-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* === MODAL INTERATIVO === */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 1000;
+}
+
+.modal-overlay.aberto {
+    display: flex;
+}
+
+.modal-caixa {
+    background-color: var(--cor-branco);
+    color: var(--cor-preto);
+    width: 100%;
+    max-width: 420px;
+    border-radius: 16px;
+    padding: 28px;
+    position: relative;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+    animation: surgirModal 0.2s ease-out;
+}
+
+@keyframes surgirModal {
+    from { transform: scale(0.92); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+.modal-fechar {
+    position: absolute;
+    top: 14px;
+    right: 16px;
+    background: none;
+    border: none;
+    font-size: 1.6rem;
+    color: #6B7280;
+    cursor: pointer;
+}
+
+.modal-caixa h3 {
+    color: var(--cor-vermelho-escuro);
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+}
+
+.modal-caixa p {
+    color: #4B5563;
+    font-size: 0.9rem;
+    margin-bottom: 18px;
+}
+
+.modal-input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #D1D5DB;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+}
+
+.modal-btn-confirmar {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--cor-aviso-laranja);
+    color: var(--cor-branco);
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+
+.lista-opcoes-modal {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.opcao-item-modal {
+    padding: 12px 15px;
+    border: 1px solid #E5E7EB;
+    border-radius: 10px;
+    background-color: #F9FAFB;
+    text-align: left;
+    font-weight: bold;
+    color: var(--cor-preto);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.opcao-item-modal:hover {
+    border-color: var(--cor-aviso-laranja);
+    background-color: #FEF3C7;
+}
+
+/* === AVISO FLUTUANTE (TOAST) === */
+.toast-aviso {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    background-color: #1F2937;
+    color: var(--cor-branco);
+    padding: 14px 20px;
+    border-radius: 12px;
+    border-left: 5px solid var(--cor-aviso-laranja);
+    font-size: 0.9rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    transform: translateY(120px);
+    opacity: 0;
+    transition: all 0.3s ease;
+    z-index: 1100;
+}
+
+.toast-aviso.visivel {
+    transform: translateY(0);
+    opacity: 1;
+}

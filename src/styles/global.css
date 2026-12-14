@@ -1,0 +1,33 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+:root {
+  
+    --cor-vermelho-escuro: #9B0303;
+    --cor-vermelho-claro: #FF7474;
+
+   
+    --cor-fundo-escuro: #1F2937;     
+    --cor-amarelo-323: #FACC15;     
+    --cor-primaria-amarela: #EAB308; 
+    --cor-aviso-laranja: #F59E0B;   
+
+
+    --cor-branco: #FFFFFF;
+    --cor-preto: #000000;
+
+  
+    --fonte-principal: sans-serif;
+}
+
+body {
+    background-color: var(--cor-fundo-escuro);
+    color: var(--cor-branco);
+    font-family: var(--fonte-principal);
+}
