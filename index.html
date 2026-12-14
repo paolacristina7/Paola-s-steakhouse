@@ -47,11 +47,10 @@
             </div>
         </section>
 
-        <!-- Seção de Ofertas / Destaques -->
         <section class="ofertas container">
             <div class="grid-ofertas">
                 <!-- Card 1 -->
-                <article class="card-oferta">
+                <article class="card-oferta" data-preco="89.90" data-expira="2026-12-20">
                     <div class="card-img">
                         <img src="./src/assets/images/filemignon.svg" alt="Filé Mignon">
                         <span class="badge-desconto">15%</span>
@@ -61,7 +60,7 @@
                 </article>
 
                 <!-- Card 2 -->
-                <article class="card-oferta">
+                <article class="card-oferta" data-preco="79.90" data-expira="2026-12-20">
                     <div class="card-img">
                         <img src="./src/assets/images/picanha.svg" alt="Picanha">
                         <span class="badge-desconto">10%</span>
@@ -71,7 +70,7 @@
                 </article>
 
                 <!-- Card 3 -->
-                <article class="card-oferta">
+                <article class="card-oferta" data-preco="110.00" data-expira="2026-12-21">
                     <div class="card-img">
                         <img src="./src/assets/images/presuntojamon.svg" alt="Presunto Jamón Ibérico de Bellota">
                         <span class="badge-desconto">25%</span>
@@ -81,7 +80,7 @@
                 </article>
 
                 <!-- Card 4 -->
-                <article class="card-oferta">
+                <article class="card-oferta" data-preco="150.00" data-expira="2026-12-22">
                     <div class="card-img">
                         <img src="./src/assets/images/carnejaponesa.svg" alt="Carne Japonesa Wagyu">
                         <span class="badge-desconto">20%</span>
@@ -92,7 +91,6 @@
             </div>
         </section>
 
-      
              <!-- Seção Como Funciona -->
         <section class="como-funciona">
             <div class="container">
@@ -200,3 +198,245 @@
     <script src="./src/scripts/scripts.js"></script>
 </body>
         </html>
+        <!-- Seção Seu Pedido para Retirada -->
+        <section class="pedido-retirada">
+            <div class="container">
+                <h2>Seu pedido para Retirada</h2>
+
+                <!-- Área do Carrossel de Itens do Pedido -->
+                <div class="carrossel-wrapper">
+                    <button type="button" class="seta-carrossel" id="seta-pedido-esq">&#10094;</button>
+
+                    <div class="lista-itens-pedido" id="lista-itens-pedido">
+                        <div class="card-adicionar-item" id="btn-adicionar-itens">
+                            <span>Adicionar Itens</span>
+                        </div>
+                    </div>
+
+                    <button type="button" class="seta-carrossel" id="seta-pedido-dir">&#10095;</button>
+                </div>
+
+                <!-- Barra de Dados e Total -->
+                <div class="barra-finalizar-pedido">
+                    <div class="campo-pedido">
+                        <label for="nome-retirada">Nome para Retirada</label>
+                        <input type="text" id="nome-retirada" placeholder="Digite seu nome...">
+                    </div>
+
+                    <div class="campo-pedido">
+                        <label for="cpf-nota">CPF na nota <small>(opcional)</small></label>
+                        <input type="text" id="cpf-nota" placeholder="000.000.000-00">
+                    </div>
+
+                    <div class="total-box">
+                        <span>Total:</span>
+                        <strong id="valor-total">R$ 0,00</strong>
+                    </div>
+
+                    <button type="button" class="btn-finalizar-pedido" id="btn-finalizar-pedido">Confirmar Pedido</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Principais Pedidos -->
+                <!-- Seção Principais Pedidos (Todos os 10 pratos na mesma fileira) -->
+        <section class="principais-pedidos">
+            <div class="container">
+                <h2>Principais Pedidos:</h2>
+
+                <div class="carrossel-wrapper">
+                    <button type="button" class="seta-carrossel btn-scroll-esq" data-alvo="grid-principais-1">&#10094;</button>
+
+                    <div class="grid-principais" id="grid-principais-1">
+                        <!-- Prato 1 -->
+                        <article class="card-prato" data-nome="Prato Costelinha BBQ" data-preco="35.00">
+                            <img src="./src/assets/images/pedido1.svg" alt="Prato Costelinha BBQ">
+                            <h3>Prato Costelinha BBQ</h3>
+                            <span class="preco-prato">R$ 35,00</span>
+                            <button type="button" class="btn-pedir-prato">Comer</button>
+                        </article>
+
+                        <!-- Prato 2 -->
+                        <article class="card-prato" data-nome="Macarrão Carbonara C/FiléMig" data-preco="40.00">
+                            <img src="./src/assets/images/pedido2.svg" alt="Macarrão Carbonara C/FiléMig">
+                            <h3>Macarrão Carbonara C/FiléMig</h3>
+                            <span class="preco-prato">R$ 40,00</span>
+                            <button type="button" class="btn-pedir-prato">Comer</button>
+                        </article>
+
+                        <!-- Prato 3 -->
+                        <article class="card-prato" data-nome="Strogonoff de Picanha" data-preco="36.99">
+                            <img src="./src/assets/images/pedido3.svg" alt="Strogonoff de Picanha">
+                            <h3>Strogonoff de Picanha</h3>
+                            <span class="preco-prato">R$ 36,99</span>
+                            <button type="button" class="btn-pedir-prato">Comer</button>
+                        </article>
+
+                        <!-- Prato 4 -->
+                        <article class="card-prato" data-nome="Prato 3 espetos mistos" data-preco="40.00">
+                            <img src="./src/assets/images/pedido4.svg" alt="Prato 3 espetos mistos">
+                            <h3>Prato 3 espetos mistos</h3>
+                            <span class="preco-prato">R$ 40,00</span>
+                            <button type="button" class="btn-pedir-prato">Comer</button>
+                        </article>
+
+                        <!-- Prato 5 -->
+                        <article class="card-prato" data-nome="Tábua de Carnes escolha" data-preco="50.00">
+                            <img src="./src/assets/images/pedido5.svg" alt="Tábua de Carnes escolha">
+                            <h3>Tábua de Carnes escolha</h3>
+                            <span class="preco-prato">R$ 50,00</span>
+                            <button type="button" class="btn-pedir-prato">Comer</button>
+                        </article>
+
+                        <!-- Prato 6 (Continuação) -->
+                        <article class="card-prato" data-nome="Prato Contra filé a cavalo" data-preco="25.00">
+                            <img src="./src/assets/images/pedido6.svg" alt="Prato Contra filé a cavalo">
+                            <h3>Prato Contra filé a cavalo</h3>
+                            <span class="preco-prato">R$ 25,00</span>
+                            <button type="button" class="btn-pedir-prato">Comer</button>
+                        </article>
+
+                        <!-- Prato 7 -->
+                        <article class="card-prato" data-nome="Parmegiana de steak carne" data-preco="28.00">
+                            <img src="./src/assets/images/pedido7.svg" alt="Parmegiana de steak carne">
+                            <h3>Parmegiana de steak carne</h3>
+                            <span class="preco-prato">R$ 28,00</span>
+                            <button type="button" class="btn-pedir-prato">Comer</button>
+                        </article>
+
+                        <!-- Prato 8 -->
+                        <article class="card-prato" data-nome="Rocambole recheado queijo" data-preco="32.99">
+                            <img src="./src/assets/images/pedido8.svg" alt="Rocambole recheado queijo">
+                            <h3>Rocambole recheado queijo</h3>
+                            <span class="preco-prato">R$ 32,99</span>
+                            <button type="button" class="btn-pedir-prato">Comer</button>
+                        </article>
+
+                        <!-- Prato 9 -->
+                        <article class="card-prato" data-nome="Carne cozida ao molho c/vege" data-preco="30.00">
+                            <img src="./src/assets/images/pedido9.svg" alt="Carne cozida ao molho c/vege">
+                            <h3>Carne cozida ao molho c/vege</h3>
+                            <span class="preco-prato">R$ 30,00</span>
+                            <button type="button" class="btn-pedir-prato">Comer</button>
+                        </article>
+
+                        <!-- Prato 10 -->
+                        <article class="card-prato" data-nome="Panquecas carne ao molho" data-preco="30.00">
+                            <img src="./src/assets/images/pedido10.svg" alt="Panquecas carne ao molho">
+                            <h3>Panquecas carne ao molho</h3>
+                            <span class="preco-prato">R$ 30,00</span>
+                            <button type="button" class="btn-pedir-prato">Comer</button>
+                        </article>
+                    </div>
+
+                    <button type="button" class="seta-carrossel btn-scroll-dir" data-alvo="grid-principais-1">&#10095;</button>
+                </div>
+            </div>
+        </section>
+
+
+    <!-- Janela Modal Reutilizável -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal-caixa">
+            <button type="button" class="modal-fechar" id="modal-fechar">&times;</button>
+            <h3 id="modal-titulo">Título</h3>
+            <p id="modal-descricao">Descrição aqui</p>
+            <div id="modal-conteudo"></div>
+        </div>
+    </div>
+
+    <!-- Aviso Flutuante (Toast) -->
+    <div class="toast-aviso" id="toast-aviso"></div>
+
+    <script src="./src/scripts/scripts.js"></script>
+
+    <!-- Seção Bebidas para acompanhar (Todas as 12 na mesma fileira) -->
+        <section class="bebidas-secao">
+            <div class="container">
+                <div class="bebidas-topo">
+                    
+                    </div>
+                </div>
+
+                <div class="grid-bebidas" id="grid-bebidas">
+            
+              
+        <section class="bebidas-secao">
+            <div class="container">
+                <!-- FILEIRA 1: BEBIDAS NORMAIS -->
+                <div class="bebidas-topo">
+                    <h2>Bebidas para acompanhar:</h2>
+                </div>
+
+                <div class="grid-bebidas" id="grid-bebidas-normais">
+                    <div class="item-bebida" data-nome="Coca-Cola" data-preco="12.00">
+                        <img src="./src/assets/images/bebida1.svg" alt="Coca-Cola">
+                        <span>Coca-Cola</span>
+                    </div>
+
+                    <div class="item-bebida" data-nome="Guaraná" data-preco="7.00">
+                        <img src="./src/assets/images/bebida2.svg" alt="Guaraná">
+                        <span>Guaraná</span>
+                    </div>
+
+                    <div class="item-bebida" data-nome="Pepsi" data-preco="7.00">
+                        <img src="./src/assets/images/bebida3.svg" alt="Pepsi Limão">
+                        <span>Pepsi Limão</span>
+                    </div>
+
+                    <div class="item-bebida" data-nome="Suco Natural Laranja" data-preco="10.00">
+                        <img src="./src/assets/images/bebida4.svg" alt="Suco Natural Laranja">
+                        <span>Suco Natural Laranja</span>
+                    </div>
+
+                    <div class="item-bebida" data-nome="Suco Natural Goiaba" data-preco="10.00">
+                        <img src="./src/assets/images/bebida5.svg" alt="Suco Natural Goiaba">
+                        <span>Suco Natural Goiaba</span>
+                    </div>
+
+                    <div class="item-bebida" data-nome="Suco Natural Abacaxi com Hortelã" data-preco="11.00">
+                        <img src="./src/assets/images/bebida6.svg" alt="Suco Natural Abacaxi com Hortelã">
+                        <span>Suco Natural Abacaxi com Hortelã</span>
+                    </div>
+                </div>
+
+                <!-- FILEIRA 2: BEBIDAS +18 -->
+                <div class="bebidas-topo bebidas-topo-18">
+                    <h2>Bebidas +18</h2>
+                </div>
+
+                <div class="grid-bebidas" id="grid-bebidas-18">
+                    <div class="item-bebida" data-nome="Cerveja Corona" data-preco="14.00" data-maior="true">
+                        <img src="./src/assets/images/bebida7.svg" alt="Cerveja Corona">
+                        <span>Cerveja Corona <small class="tag-18"></small></span>
+                    </div>
+
+                    <div class="item-bebida" data-nome="Cerveja Heineken" data-preco="13.00" data-maior="true">
+                        <img src="./src/assets/images/bebida8.svg" alt="Cerveja Heineken">
+                        <span>Cerveja Heineken <small class="tag-18"></small></span>
+                    </div>
+
+                    <div class="item-bebida" data-nome="Cerveja Itaipava" data-preco="8.00" data-maior="true">
+                        <img src="./src/assets/images/bebida9.svg" alt="Cerveja Itaipava">
+                        <span>Cerveja Itaipava <small class="tag-18"></small></span>
+                    </div>
+
+                    <div class="item-bebida" data-nome="Gin Sabores" data-preco="24.00" data-maior="true">
+                        <img src="./src/assets/images/bebida10.svg" alt="Gin Sabores">
+                        <span>Gin Sabores <small class="tag-18"></small></span>
+                    </div>
+
+                    <div class="item-bebida" data-nome="Ice's" data-preco="12.00" data-maior="true">
+                        <img src="./src/assets/images/bebida11.svg" alt="Ice's">
+                        <span>Ice's <small class="tag-18"></small></span>
+                    </div>
+
+                    <div class="item-bebida" data-nome="Caipirinha" data-preco="19.00" data-maior="true">
+                        <img src="./src/assets/images/bebida12.svg" alt="Caipirinha">
+                        <span>Caipirinha <small class="tag-18"></small></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+</body>
+</html>
