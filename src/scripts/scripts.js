@@ -239,3 +239,96 @@ document.addEventListener('click', function (e) {
         return;
     }
 });
+// === 1. ABAS DELIVERY E RETIRAR NO BANNER PRINCIPAL ===
+document.addEventListener('click', function (e) {
+    const aba = e.target.closest('.aba');
+    if (!aba) return;
+
+    document.querySelectorAll('.aba').forEach(function (item) {
+        item.classList.remove('ativa');
+    });
+    aba.classList.add('ativa');
+
+    const inputEnd = document.querySelector('.form-endereco input');
+    if (inputEnd) {
+        inputEnd.placeholder = aba.textContent.includes('Retirar')
+            ? '📍 Digite seu bairro ou unidade para retirada...'
+            : '📍 Digite seu endereço para entrega...';
+    }
+});
+
+// === 2. OS 4 PRATOS DO TOPO (COM DESCONTO E VALIDADE) NO CARRINHO ===
+function verificarValidadeOfertas() {
+    const hoje = new Date();
+    hoje.setHours(0, 0, 0, 0);
+
+    document.querySelectorAll('.card-oferta').forEach(function (card) {
+        const dataLimiteStr = card.dataset.expira;
+        const tagDias = card.querySelector('.tag-dias');
+        if (!dataLimiteStr || !tagDias) return;
+
+        const dataLimite = new Date(dataLimiteStr + 'T00:00:00');
+        const diasRestantes = Math.ceil((dataLimite - hoje) / (1000 * 60 * 60 * 24));
+
+        if (diasRestantes <= 0) {
+            card.dataset.expirado = 'true';
+            card.style.opacity = '0.55';
+            tagDias.textContent = 'Oferta encerrada — Novo prato em breve';
+            tagDias.style.backgroundColor = '#FEE2E2';
+            tagDias.style.color = '#DC2626';
+        } else {
+            tagDias.textContent = diasRestantes === 1
+                ? 'Último dia para encerrar!'
+                : diasRestantes + ' Dias para encerrar';
+        }
+    });
+}
+
+verificarValidadeOfertas();
+
+document.addEventListener('click', function (e) {
+    const cardOferta = e.target.closest('.card-oferta');
+    if (!cardOferta) return;
+
+    const nome = cardOferta.querySelector('h3').textContent;
+
+    if (cardOferta.dataset.expirado === 'true') {
+        if (typeof mostrarToast === 'function') {
+            mostrarToast('⏳ Esta promoção já encerrou! Em breve teremos um novo prato aqui.');
+        }
+        return;
+    }
+
+    const precoOriginal = parseFloat(cardOferta.dataset.preco || '80');
+    const textoDesconto = cardOferta.querySelector('.badge-desconto').textContent;
+    const porcentagem = parseFloat(textoDesconto.replace('%', '')) || 0;
+    const precoComDesconto = precoOriginal - (precoOriginal * (porcentagem / 100));
+
+    const htmlOferta =
+        '<p style="margin-bottom: 14px; font-size: 1rem;">' +
+        'De <del style="color: #9CA3AF;">R$ ' + precoOriginal.toFixed(2).replace('.', ',') + '</del> ' +
+        'por <strong style="color: #F59E0B; font-size: 1.25rem;">R$ ' + precoComDesconto.toFixed(2).replace('.', ',') + '</strong> (' + textoDesconto + ' OFF)' +
+        '</p>' +
+        '<button type="button" class="modal-btn-confirmar" id="btn-confirmar-oferta">Quero Aproveitar e Adicionar ao Pedido</button>';
+
+    if (typeof abrirModal === 'function') {
+        abrirModal('🔥 Oferta Especial: ' + nome, 'Aproveite esta promoção antes que o prazo acabe:', htmlOferta);
+    }
+
+    const btnConfirmar = document.getElementById('btn-confirmar-oferta');
+    if (btnConfirmar) {
+        btnConfirmar.addEventListener('click', function () {
+            if (typeof carrinho !== 'undefined') {
+                carrinho.push({
+                    nome: nome + ' (' + textoDesconto + ' OFF)',
+                    preco: precoComDesconto
+                });
+                if (typeof atualizarCarrinho === 'function') atualizarCarrinho();
+            }
+            if (typeof fecharModal === 'function') fecharModal();
+            if (typeof mostrarToast === 'function') {
+                mostrarToast('🛒 "' + nome + '" adicionado com desconto!');
+            }
+        });
+    }
+});
