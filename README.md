@@ -1,10 +1,6 @@
 # 🥩 Paola's Steakhouse
-
+ https://paolacristina7.github.io/Paola-s-steakhouse/
 > Uma experiência gastronômica digital moderna, interativa e responsiva para pedidos online, delivery, drive-thru e retirada no local.
-
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
 
 ---
 
