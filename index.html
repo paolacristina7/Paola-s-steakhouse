@@ -156,32 +156,7 @@
             </div>
         </section>
 
-        <!-- Seção Detalhes de Retirada -->
-        <section class="detalhes-retirada">
-            <div class="container">
-                <h2>Detalhes de Retirada:</h2>
-
-                <div class="retirada-grid">
-                    <!-- Caixa Esquerda: Unidade Selecionada -->
-                    <div class="card-retirada">
-                        <h3>Unidade Selecionada:</h3>
-                        <input type="text" id="input-unidade" placeholder="Nenhuma unidade selecionada..." readonly>
-
-                        <div class="status-pronto">
-                            <span>🕒 Pronto em *</span>
-                        </div>
-
-                        <button type="button" class="btn-alterar-unidade" id="btn-alterar-unidade">Alterar Unidade</button>
-                    </div>
-
-                    <!-- Caixa Direita: Botões de Ação -->
-                    <div class="card-retirada card-botoes-retirada">
-                        <button type="button" class="btn-retirar-agora" id="btn-retirar-agora">Retirar Agora (*)</button>
-                        <button type="button" class="btn-agendar" id="btn-agendar">Agendar Horário</button>
-                    </div>
-                </div>
-            </div>
-        </section>
+    
 <!-- Janela Modal Reutilizável -->
     <div class="modal-overlay" id="modal-overlay">
         <div class="modal-caixa">
@@ -198,10 +173,32 @@
     <script src="./src/scripts/scripts.js"></script>
 </body>
         </html>
-        <!-- Seção Seu Pedido para Retirada -->
-        <section class="pedido-retirada">
+         <!-- Seção Detalhes de Retirada -->
+        <section class="detalhes-retirada">
             <div class="container">
-                <h2>Seu pedido para Retirada</h2>
+                <h2>Detalhes de Retirada:</h2>
+
+                <div class="retirada-grid">
+                    <!-- Caixa Esquerda: Unidade Selecionada -->
+                    <div class="card-retirada">
+                        <h3>Unidade Selecionada:</h3>
+                        <input type="text" id="input-unidade" placeholder="Nenhuma unidade selecionada..." readonly>
+
+                        <!-- Começa escondido e só aparece ao escolher uma unidade -->
+                        <div class="status-pronto" id="status-pronto" style="display: none;">
+                            <span id="texto-pronto">🕒 Pronto em *</span>
+                        </div>
+
+                        <button type="button" class="btn-alterar-unidade" id="btn-alterar-unidade">Alterar Unidade</button>
+                    </div>
+
+                    <!-- Caixa Direita: Apenas Agendar Horário -->
+                    <div class="card-retirada card-botoes-retirada">
+                        <button type="button" class="btn-agendar" id="btn-agendar">Agendar Horário</button>
+                    </div>
+                </div>
+            </div>
+        </section>
 
                 <!-- Área do Carrossel de Itens do Pedido -->
                 <div class="carrossel-wrapper">
@@ -350,17 +347,9 @@
 
     <script src="./src/scripts/scripts.js"></script>
 
-    <!-- Seção Bebidas para acompanhar (Todas as 12 na mesma fileira) -->
-        <section class="bebidas-secao">
-            <div class="container">
-                <div class="bebidas-topo">
-                    
-                    </div>
-                </div>
 
-                <div class="grid-bebidas" id="grid-bebidas">
-            
-              
+
+           <!-- Seção Bebidas (2 Fileiras limpas: Normais e +18) -->
         <section class="bebidas-secao">
             <div class="container">
                 <!-- FILEIRA 1: BEBIDAS NORMAIS -->
@@ -369,9 +358,9 @@
                 </div>
 
                 <div class="grid-bebidas" id="grid-bebidas-normais">
-                    <div class="item-bebida" data-nome="Coca-Cola" data-preco="12.00">
-                        <img src="./src/assets/images/bebida1.svg" alt="Coca-Cola">
-                        <span>Coca-Cola</span>
+                    <div class="item-bebida" data-nome="Coca-Cola 2L" data-preco="12.00">
+                        <img src="./src/assets/images/bebida1.svg" alt="Coca-Cola 2L">
+                        <span>Coca-Cola 2L</span>
                     </div>
 
                     <div class="item-bebida" data-nome="Guaraná" data-preco="7.00">
@@ -379,7 +368,7 @@
                         <span>Guaraná</span>
                     </div>
 
-                    <div class="item-bebida" data-nome="Pepsi" data-preco="7.00">
+                    <div class="item-bebida" data-nome="Pepsi Limão" data-preco="7.00">
                         <img src="./src/assets/images/bebida3.svg" alt="Pepsi Limão">
                         <span>Pepsi Limão</span>
                     </div>
@@ -408,35 +397,151 @@
                 <div class="grid-bebidas" id="grid-bebidas-18">
                     <div class="item-bebida" data-nome="Cerveja Corona" data-preco="14.00" data-maior="true">
                         <img src="./src/assets/images/bebida7.svg" alt="Cerveja Corona">
-                        <span>Cerveja Corona <small class="tag-18"></small></span>
+                        <span>Cerveja Corona <small class="tag-18">+18</small></span>
                     </div>
 
                     <div class="item-bebida" data-nome="Cerveja Heineken" data-preco="13.00" data-maior="true">
                         <img src="./src/assets/images/bebida8.svg" alt="Cerveja Heineken">
-                        <span>Cerveja Heineken <small class="tag-18"></small></span>
+                        <span>Cerveja Heineken <small class="tag-18">+18</small></span>
                     </div>
 
                     <div class="item-bebida" data-nome="Cerveja Itaipava" data-preco="8.00" data-maior="true">
                         <img src="./src/assets/images/bebida9.svg" alt="Cerveja Itaipava">
-                        <span>Cerveja Itaipava <small class="tag-18"></small></span>
+                        <span>Cerveja Itaipava <small class="tag-18">+18</small></span>
                     </div>
 
                     <div class="item-bebida" data-nome="Gin Sabores" data-preco="24.00" data-maior="true">
                         <img src="./src/assets/images/bebida10.svg" alt="Gin Sabores">
-                        <span>Gin Sabores <small class="tag-18"></small></span>
+                        <span>Gin Sabores <small class="tag-18">+18</small></span>
                     </div>
 
                     <div class="item-bebida" data-nome="Ice's" data-preco="12.00" data-maior="true">
                         <img src="./src/assets/images/bebida11.svg" alt="Ice's">
-                        <span>Ice's <small class="tag-18"></small></span>
+                        <span>Ice's <small class="tag-18">+18</small></span>
                     </div>
 
                     <div class="item-bebida" data-nome="Caipirinha" data-preco="19.00" data-maior="true">
                         <img src="./src/assets/images/bebida12.svg" alt="Caipirinha">
-                        <span>Caipirinha <small class="tag-18"></small></span>
+                        <span>Caipirinha <small class="tag-18">+18</small></span>
                     </div>
                 </div>
             </div>
         </section>
+            </div>
+        </section>
+        <!-- Seção Novidades (com as 2 imagens) -->
+        <section class="novidades-secao">
+            <div class="container">
+                <h2>Novidades:</h2>
+
+                <div class="lista-novidades">
+                    <!-- Novidade 1 -->
+                    <article class="card-novidade">
+                        <div class="novidade-texto">
+                            <h3>Prato novo e moderno! <span class="destaque-laranja">Carangueijo grelhado com vegetais</span></h3>
+                            <p>Experimente o melhor do mar com tempero especial da casa e vegetais selecionados na brasa.</p>
+                            <button type="button" class="btn-novidade" data-nome="Carangueijo grelhado com vegetais" data-preco="64.90">
+                                Pedir Agora &rsaquo;
+                            </button>
+                        </div>
+                        <div class="novidade-img">
+                            <img src="./src/assets/images/novidade1.svg" alt="Carangueijo grelhado com vegetais">
+                        </div>
+                    </article>
+
+                    <!-- Novidade 2 (Invertida) -->
+                    <article class="card-novidade card-novidade-invertido">
+                        <div class="novidade-img">
+                            <img src="./src/assets/images/novidade2.svg" alt="Carnes de peixe frango e bovina na moranga">
+                        </div>
+                        <div class="novidade-texto">
+                            <h3>Prato novo! <span class="destaque-laranja">Carnes de peixe frango e bovina na moranga</span></h3>
+                            <p>Uma combinação cremosa e irresistível servida diretamente na moranga assada.</p>
+                            <button type="button" class="btn-novidade" data-nome="Mix na Moranga Assada" data-preco="72.90">
+                                Pedir Agora &rsaquo;
+                            </button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+       <!-- Seção Banner de Avaliação -->
+        <section class="banner-avaliacao">
+            <div class="container banner-avaliacao-conteudo">
+                <h2>Gostou da sua experiência<br>aqui? Nos avalie!</h2>
+
+                <!-- Estrelas Interativas -->
+                <div class="estrelas-avaliacao" id="estrelas-avaliacao">
+                    <span class="estrela" data-nota="1">&#9733;</span>
+                    <span class="estrela" data-nota="2">&#9733;</span>
+                    <span class="estrela" data-nota="3">&#9733;</span>
+                    <span class="estrela" data-nota="4">&#9733;</span>
+                    <span class="estrela" data-nota="5">&#9733;</span>
+                </div>
+                <p class="feedback-nota" id="feedback-nota"></p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé Escuro -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Coluna 1: Delivery -->
+                <div class="footer-col">
+                    <h4>Delivery</h4>
+                    <ul>
+                        <li><a href="https://wa.me" target="_blank">Whatsapp</a></li>
+                        <li><span>11940028922</span></li>
+                    </ul>
+                </div>
+
+                <!-- Coluna 2: Contact -->
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="#">Email ou Zap</a></li>
+                        <li><a href="#">Seja parceiro</a></li>
+                        <li><a href="#">Trabalhe conosco</a></li>
+                    </ul>
+                </div>
+
+                <!-- Coluna 3: SIGA-NOS & Contato de Erro -->
+                <div class="footer-col footer-newsletter">
+                    <h4>SIGA-NOS</h4>
+                    <div class="redes-sociais">
+                        <a href="#" aria-label="Instagram">📸</a>
+                    </div>
+
+                    <p class="texto-newsletter">Algum erro? nos contate</p>
+                    <form class="form-newsletter" id="form-newsletter">
+                        <input type="email" id="input-newsletter" value="paolasteakhouse10@gmail.com" placeholder="✉️ Digite seu e-mail" required>
+                        <button type="submit">Enviar</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>Restaurante Paola's Steakhouse, 2026</span>
+                <span>🧡 by Paola Cristina</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Janela Modal Reutilizável -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal-caixa">
+            <button type="button" class="modal-fechar" id="modal-fechar">&times;</button>
+            <h3 id="modal-titulo">Título</h3>
+            <p id="modal-descricao">Descrição aqui</p>
+            <div id="modal-conteudo"></div>
+        </div>
+    </div>
+
+    <!-- Aviso Flutuante (Toast) -->
+    <div class="toast-aviso" id="toast-aviso"></div>
+
+    <script src="./src/scripts/scripts.js"></script>
 </body>
 </html>
